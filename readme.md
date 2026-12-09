@@ -1,4 +1,4 @@
-# Uni-Reaction
+# AlignReact
 
 Official Implementation of paper:
 
